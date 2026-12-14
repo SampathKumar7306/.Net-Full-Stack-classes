@@ -1,0 +1,36 @@
+body {
+    background-color: lightyellow;
+    font-family: Arial;
+}
+
+h1 {
+    color: blue;
+    text-align: center;
+    text-shadow: 2px 2px 3px gray;
+}
+
+h2 {
+    color: #ff0000;
+    text-transform: uppercase;
+    text-decoration: underline;
+}
+
+.name {
+    color: rgb(0, 128, 0);
+    font-size: 25px;
+    font-weight: bold;
+}
+
+.about {
+    color: rgba(0, 0, 255, 0.8);
+    font-style: italic;
+    letter-spacing: 2px;
+    word-spacing: 5px;
+}
+
+.course {
+    color: hsl(280, 100%, 40%);
+    background-color: hsla(60, 100%, 50%, 0.5);
+    font-size: 20px;
+    text-align: center;
+}

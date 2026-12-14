@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Registration</title>
+</head>
+
+<body>
+
+<h1 align="center">STUDENT REGISTRATION FORM</h1>
+
+<form>
+
+    <fieldset>
+
+        <legend>Personal Information</legend>
+
+        <label>Full Name:</label>
+        <input type="text" name="fullname"
+        placeholder="Enter your name" required>
+        <br><br>
+
+        <label>Username:</label>
+        <input type="text" name="username">
+        <br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password">
+        <br><br>
+
+        <label>Confirm Password:</label>
+        <input type="password" name="confirm">
+        <br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email">
+        <br><br>
+
+        <label>Phone:</label>
+        <input type="tel" name="phone">
+        <br><br>
+
+        <label>Date of Birth:</label>
+        <input type="date" name="dob">
+        <br><br>
+
+        <label>Address:</label>
+        <textarea name="address"></textarea>
+        <br><br>
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>Gender</legend>
+
+        <input type="radio" name="gender" value="male">
+        Male
+
+        <input type="radio" name="gender" value="female">
+        Female
+
+        <input type="radio" name="gender" value="other">
+        Other
+
+    </fieldset>
+
+    <fieldset>
+
+        <legend>Technical Skills</legend>
+
+        <input type="checkbox" name="skills" value="HTML"> HTML
+
+        <input type="checkbox" name="skills" value="CSS"> CSS
+
+        <input type="checkbox" name="skills" value="JavaScript">
+        JavaScript
+
+        <input type="checkbox" name="skills" value="Java"> Java
+
+        <input type="checkbox" name="skills" value="Python"> Python
+
+        <input type="checkbox" name="skills" value="C#"> C#
+
+    </fieldset>
+
+    <br>
+
+    <label>Select State:</label>
+
+    <select name="state">
+        <option>Andhra Pradesh</option>
+        <option>Telangana</option>
+        <option>Tamil Nadu</option>
+        <option>Karnataka</option>
+    </select>
+
+    <br><br>
+
+    <label>Select Course:</label>
+
+    <select name="course">
+        <option>Computer Science</option>
+        <option>Information Technology</option>
+        <option>Artificial Intelligence</option>
+    </select>
+
+    <br><br>
+
+    <label>Qualification:</label>
+
+    <select name="qualification">
+        <option>B.Tech</option>
+        <option>M.Tech</option>
+        <option>MBA</option>
+        <option>Degree</option>
+    </select>
+
+    <br><br>
+
+    <button type="submit">Register</button>
+
+    <button type="reset">Reset</button>
+
+</form>
+
+</body>
+</html>
