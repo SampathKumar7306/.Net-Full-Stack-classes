@@ -1,0 +1,188 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>User Management Dashboard</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+    <div class="dashboard">
+
+        <!-- Sidebar -->
+        <aside class="sidebar">
+            <div class="logo">
+                <span class="logo-icon">U</span>
+                <h2>UserHub</h2>
+            </div>
+
+            <nav>
+                <a href="#" class="active">▦ Dashboard</a>
+                <a href="#users">♙ Users</a>
+                <a href="#statistics">▤ Statistics</a>
+            </nav>
+
+            <div class="sidebar-footer">
+                <p>USER MANAGEMENT</p>
+                <small>Admin Dashboard v1.0</small>
+            </div>
+        </aside>
+
+        <!-- Main Content -->
+        <main class="main-content">
+
+            <header class="topbar">
+                <div>
+                    <h1>User Management</h1>
+                    <p>Manage and monitor your users in one place.</p>
+                </div>
+
+                <button id="refreshBtn" class="refresh-btn">
+                    ↻ Refresh Data
+                </button>
+            </header>
+
+            <!-- Statistics -->
+            <section class="stats-grid" id="statistics">
+
+                <div class="stat-card">
+                    <div class="stat-icon purple">♙</div>
+                    <div>
+                        <p>Total Users</p>
+                        <h2 id="totalUsers">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon blue">♂</div>
+                    <div>
+                        <p>Male Users</p>
+                        <h2 id="maleUsers">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon pink">♀</div>
+                    <div>
+                        <p>Female Users</p>
+                        <h2 id="femaleUsers">0</h2>
+                    </div>
+                </div>
+
+                <div class="stat-card">
+                    <div class="stat-icon orange">▤</div>
+                    <div>
+                        <p>Departments</p>
+                        <h2 id="totalDepartments">0</h2>
+                    </div>
+                </div>
+
+            </section>
+
+            <!-- Department Statistics -->
+            <section class="department-section">
+                <h2>Department Overview</h2>
+                <div id="departmentStats" class="department-stats"></div>
+            </section>
+
+            <!-- User Section -->
+            <section class="users-section" id="users">
+
+                <div class="section-heading">
+                    <div>
+                        <h2>All Users</h2>
+                        <p>View, search, filter and manage users.</p>
+                    </div>
+
+                    <span id="resultCount">0 users</span>
+                </div>
+
+                <!-- Search -->
+                <div class="toolbar">
+
+                    <input
+                        type="text"
+                        id="searchInput"
+                        placeholder="Search by first or last name..."
+                    >
+
+                    <!-- Gender Filter -->
+                    <select id="genderFilter">
+                        <option value="all">All Genders</option>
+                        <option value="male">Male</option>
+                        <option value="female">Female</option>
+                    </select>
+
+                    <!-- Age Filter -->
+                    <select id="ageFilter">
+                        <option value="all">All Ages</option>
+                        <option value="above">Above 30</option>
+                        <option value="below">Below 30</option>
+                    </select>
+
+                    <!-- Department Filter -->
+                    <select id="departmentFilter">
+                        <option value="all">All Departments</option>
+                    </select>
+
+                    <!-- Sorting -->
+                    <select id="sortFilter">
+                        <option value="default">Sort By</option>
+                        <option value="az">Name A-Z</option>
+                        <option value="za">Name Z-A</option>
+                        <option value="ageAsc">Age Ascending</option>
+                        <option value="ageDesc">Age Descending</option>
+                    </select>
+
+                </div>
+
+                <!-- Loading and Error -->
+                <div id="statusMessage" class="status-message">
+                    Loading users...
+                </div>
+
+                <!-- User Cards -->
+                <div id="userContainer" class="user-grid"></div>
+
+                <!-- Pagination -->
+                <div class="pagination">
+
+                    <button id="prevBtn" disabled>
+                        ← Previous
+                    </button>
+
+                    <span id="pageInfo">Page 1</span>
+
+                    <button id="nextBtn" disabled>
+                        Next →
+                    </button>
+
+                </div>
+
+            </section>
+
+        </main>
+    </div>
+
+    <!-- User Details Modal -->
+    <div id="userModal" class="modal">
+
+        <div class="modal-content">
+
+            <button id="closeModal" class="close-btn">
+                &times;
+            </button>
+
+            <div id="modalBody"></div>
+
+        </div>
+
+    </div>
+
+    <script src="js/script.js"></script>
+
+</body>
+</html>
